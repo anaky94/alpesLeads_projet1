@@ -1,0 +1,93 @@
+POST LINKEDIN — PROJET 1 : SUIVI VENDEUR AUTOMATIQUE
+=====================================================
+AlpesLeads · À publier après démo ou premier client
+
+
+VERSION RECOMMANDÉE — "Résultat avant/après"
+--------------------------------------------
+
+Avant : le vendeur rappelle l'agence pour savoir si son appartement a été visité.
+Après : il reçoit un email personnalisé automatiquement 30 secondes après la visite.
+
+J'ai automatisé ce workflow aujourd'hui pour les agences immobilières de la région Chambéry / Annecy.
+
+Concrètement :
+✅ L'agent remplit son tableau habituel
+✅ Le système détecte la nouvelle visite
+✅ Claude rédige un message chaleureux et personnalisé
+✅ L'email part sans intervention humaine
+
+Résultat pour l'agence :
+— Zéro appel de relance vendeur
+— Vendeurs satisfaits = mandats conservés
+— Agents qui se concentrent sur la vente
+
+C'est le genre de système simple mais rentable que je déploie avec AlpesLeads.
+
+Tu gères une agence immobilière en Savoie / Haute-Savoie ? On peut en parler. 📩
+
+
+VERSION 2 — "Storytelling technique"
+-------------------------------------
+
+J'ai construit aujourd'hui un système qui résout un vrai problème d'agence immobilière.
+
+Le problème :
+Les vendeurs rappellent leur agence pour avoir des nouvelles de leurs visites.
+L'agent s'interrompt. Répond. Rassure. Répète.
+3h perdues par semaine. Des mandats qui partent chez le concurrent.
+
+La solution que j'ai construite :
+→ L'agent note la visite dans Google Sheets (comme d'habitude)
+→ n8n détecte la nouvelle ligne
+→ Claude API rédige un message personnalisé
+→ Le vendeur reçoit un email en moins de 30 secondes
+
+Sans que l'agent fasse quoi que ce soit.
+
+Stack utilisé :
+• n8n self-hosted
+• Google Sheets
+• Claude API (Anthropic)
+• Gmail
+
+Coût de fonctionnement : ~8€/mois
+Temps gagné : 3h/semaine par agence
+
+C'est ce que je propose aux agences immobilières de Chambéry et Annecy avec AlpesLeads.
+
+Si tu connais une agence qui perd du temps sur ce genre de tâches, envoie-moi un message. 👇
+
+
+VERSION 3 — "Build in public / court"
+--------------------------------------
+
+Workflow construit ce jour ✓
+
+Problème : les vendeurs immobiliers relancent leur agence pour avoir des nouvelles de leurs visites.
+
+Ma solution en 4 étapes :
+1. Agent note la visite dans Google Sheets
+2. n8n détecte automatiquement
+3. Claude API rédige le message personnalisé
+4. Email envoyé au vendeur en 30 secondes
+
+Coût : 8€/mois
+Temps gagné : 3h/semaine
+
+C'est ce que propose AlpesLeads aux agences de Chambéry et Annecy.
+
+La prochaine étape : synchronisation automatique des annonces sur les portails immobiliers.
+
+Suite au prochain épisode. 👀
+
+#immobilier #automatisation #n8n #AI #Savoie #HauteSavoie
+
+
+CONSEILS DE PUBLICATION
+-----------------------
+- Horaire idéal : mardi ou jeudi entre 8h et 9h30
+- Ajouter une capture d'écran du workflow n8n OU de l'email reçu par le vendeur
+- Taguer des agences locales si tu les connais (avec leur permission)
+- Répondre à tous les commentaires dans les 2h pour booster la portée
+- Version recommandée pour convertir un prospect : Version 1 (Avant/Après)
